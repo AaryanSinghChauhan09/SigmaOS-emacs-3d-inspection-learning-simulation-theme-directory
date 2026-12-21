@@ -7,7 +7,7 @@ description = "Emacs 3D inspection learning simulation theme directory — Sigma
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-inspection-learning-simulation-theme-directory"]
 depends_on = []
 
 [maturity]
